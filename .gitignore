@@ -1,0 +1,8 @@
+node_modules/
+*.json.key
+keypair*.json
+*.keypair.json
+.env
+config.local.json
+state/
+*-keypair.json

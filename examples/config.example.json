@@ -1,0 +1,41 @@
+{
+  "cluster": "devnet",
+  "rpcUrl": "https://api.devnet.solana.com",
+  "dasUrl": "https://YOUR-DAS-ENABLED-RPC",
+  "dasHeaders": {},
+  "keypairPath": "./buyback-keypair.json",
+  "stateDir": "./state",
+  "buyback": {
+    "tokenMint": "YOUR_TOKEN_MINT",
+    "revenue": {
+      "type": "core-candy-machine",
+      "candyMachine": "YOUR_CANDY_MACHINE",
+      "usdPerItem": 77.77
+    },
+    "burnShare": 0.0777,
+    "stakingShare": 0.02,
+    "stakingWallet": "YOUR_STAKING_REWARDS_WALLET",
+    "slippageBps": 300,
+    "maxBuySol": 0.25,
+    "feeReserveSol": 0.01
+  },
+  "staking": {
+    "keypairPath": "./staking-keypair.json",
+    "tokenMint": "YOUR_TOKEN_MINT",
+    "collection": "YOUR_CORE_COLLECTION",
+    "payoutFraction": 0.0384615,
+    "maxGapHours": 8,
+    "minFeeSol": 0.005,
+    "requireHolderBalance": true,
+    "excludeWallets": []
+  },
+  "feeShare": {
+    "keypairPath": "./feeshare-keypair.json",
+    "feeMint": "PUMP_FUN_COIN_WITH_SHARED_FEES",
+    "burnMint": "TOKEN_TO_BUY_AND_BURN",
+    "minDistributeSol": 0.002,
+    "minBuySol": 0.01,
+    "feeReserveSol": 0.01,
+    "slippageBps": 300
+  }
+}
